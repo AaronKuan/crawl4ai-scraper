@@ -84,8 +84,8 @@ You signed in with another tab or window. [Reload](https://github.com/unclecode/
 
 ## Repository navigation
   * [Code](https://github.com/unclecode/crawl4ai)
-  * [Issues57 (57)](https://github.com/unclecode/crawl4ai/issues)
-  * [Pull requests305 (305)](https://github.com/unclecode/crawl4ai/pulls)
+  * [Issues60 (60)](https://github.com/unclecode/crawl4ai/issues)
+  * [Pull requests306 (306)](https://github.com/unclecode/crawl4ai/pulls)
   * [Discussions](https://github.com/unclecode/crawl4ai/discussions)
   * [Actions](https://github.com/unclecode/crawl4ai/actions)
   * [Projects](https://github.com/unclecode/crawl4ai/projects)
