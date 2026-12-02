@@ -84,8 +84,8 @@ You signed in with another tab or window. [Reload](https://github.com/unclecode/
 
 ## Repository navigation
   * [Code](https://github.com/unclecode/crawl4ai)
-  * [Issues61 (61)](https://github.com/unclecode/crawl4ai/issues)
-  * [Pull requests313 (313)](https://github.com/unclecode/crawl4ai/pulls)
+  * [Issues60 (60)](https://github.com/unclecode/crawl4ai/issues)
+  * [Pull requests316 (316)](https://github.com/unclecode/crawl4ai/pulls)
   * [Discussions](https://github.com/unclecode/crawl4ai/discussions)
   * [Actions](https://github.com/unclecode/crawl4ai/actions)
   * [Projects](https://github.com/unclecode/crawl4ai/projects)
@@ -101,7 +101,7 @@ Public
   * Sponsor
   * [Notifications](https://github.com/login?return_to=%2Funclecode%2Fcrawl4ai)You must be signed in to change notification settings
   * [Fork9.2k (9.2k)](https://github.com/login?return_to=%2Funclecode%2Fcrawl4ai)
-  * [Star88.3k (88.3k)](https://github.com/login?return_to=%2Funclecode%2Fcrawl4ai)You must be signed in to star a repository
+  * [Star88.4k (88.4k)](https://github.com/login?return_to=%2Funclecode%2Fcrawl4ai)You must be signed in to star a repository
 
 
 ## About
@@ -120,7 +120,7 @@ Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for A
 [Security policy](https://github.com/unclecode/crawl4ai#security-ov-file)
 [Activity](https://github.com/unclecode/crawl4ai/activity)
 ### Stars
-**88.3k** stars
+**88.4k** stars
 ### Watchers
 **424** watching
 ### Forks
@@ -690,7 +690,7 @@ Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for A
 [Security policy](https://github.com/unclecode/crawl4ai#security-ov-file)
 [Activity](https://github.com/unclecode/crawl4ai/activity)
 ### Stars
-**88.3k** stars
+**88.4k** stars
 ### Watchers
 **424** watching
 ### Forks
