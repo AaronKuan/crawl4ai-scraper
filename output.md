@@ -32,7 +32,7 @@
   * Businesses
     * By Stage
       * [Enterprises](https://github.com/enterprise)
-      * [Team](https://github.com/team)
+      * [Small and medium teams](https://github.com/team)
       * [Startups](https://github.com/enterprise/startups)
       * [Nonprofits](https://github.com/solutions/industry/nonprofits)
     * By Industry
@@ -84,8 +84,8 @@ You signed in with another tab or window. [Reload](https://github.com/unclecode/
 
 ## Repository navigation
   * [Code](https://github.com/unclecode/crawl4ai)
-  * [Issues60 (60)](https://github.com/unclecode/crawl4ai/issues)
-  * [Pull requests316 (316)](https://github.com/unclecode/crawl4ai/pulls)
+  * [Issues64 (64)](https://github.com/unclecode/crawl4ai/issues)
+  * [Pull requests322 (322)](https://github.com/unclecode/crawl4ai/pulls)
   * [Discussions](https://github.com/unclecode/crawl4ai/discussions)
   * [Actions](https://github.com/unclecode/crawl4ai/actions)
   * [Projects](https://github.com/unclecode/crawl4ai/projects)
@@ -98,10 +98,10 @@ More items
 ![unclecode](https://avatars.githubusercontent.com/u/12494079?s=60&v=4)
 **[crawl4ai](https://github.com/unclecode/crawl4ai)**
 Public
-  * Sponsor
+  * [Sponsor](https://github.com/sponsors/unclecode)
   * [Notifications](https://github.com/login?return_to=%2Funclecode%2Fcrawl4ai)You must be signed in to change notification settings
   * [Fork9.2k (9.2k)](https://github.com/login?return_to=%2Funclecode%2Fcrawl4ai)
-  * [Star88.4k (88.4k)](https://github.com/login?return_to=%2Funclecode%2Fcrawl4ai)You must be signed in to star a repository
+  * [Star88.5k (88.5k)](https://github.com/login?return_to=%2Funclecode%2Fcrawl4ai)You must be signed in to star a repository
 
 
 ## About
@@ -120,7 +120,7 @@ Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for A
 [Security policy](https://github.com/unclecode/crawl4ai#security-ov-file)
 [Activity](https://github.com/unclecode/crawl4ai/activity)
 ### Stars
-**88.4k** stars
+**88.5k** stars
 ### Watchers
 **424** watching
 ### Forks
@@ -690,7 +690,7 @@ Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for A
 [Security policy](https://github.com/unclecode/crawl4ai#security-ov-file)
 [Activity](https://github.com/unclecode/crawl4ai/activity)
 ### Stars
-**88.4k** stars
+**88.5k** stars
 ### Watchers
 **424** watching
 ### Forks
