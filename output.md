@@ -85,7 +85,7 @@ You signed in with another tab or window. [Reload](https://github.com/unclecode/
 ## Repository navigation
   * [Code](https://github.com/unclecode/crawl4ai)
   * [Issues64 (64)](https://github.com/unclecode/crawl4ai/issues)
-  * [Pull requests330 (330)](https://github.com/unclecode/crawl4ai/pulls)
+  * [Pull requests331 (331)](https://github.com/unclecode/crawl4ai/pulls)
   * [Discussions](https://github.com/unclecode/crawl4ai/discussions)
   * [Actions](https://github.com/unclecode/crawl4ai/actions)
   * [Projects](https://github.com/unclecode/crawl4ai/projects)
@@ -120,7 +120,7 @@ Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for A
 [Security policy](https://github.com/unclecode/crawl4ai#security-ov-file)
 [Activity](https://github.com/unclecode/crawl4ai/activity)
 ### Stars
-**88.5k** stars
+**88.6k** stars
 ### Watchers
 **425** watching
 ### Forks
@@ -1584,7 +1584,7 @@ Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for A
 [Security policy](https://github.com/unclecode/crawl4ai#security-ov-file)
 [Activity](https://github.com/unclecode/crawl4ai/activity)
 ### Stars
-**88.5k** stars
+**88.6k** stars
 ### Watchers
 **425** watching
 ### Forks
