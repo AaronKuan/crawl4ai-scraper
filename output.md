@@ -85,7 +85,7 @@ You signed in with another tab or window. [Reload](https://github.com/unclecode/
 ## Repository navigation
   * [Code](https://github.com/unclecode/crawl4ai)
   * [Issues64 (64)](https://github.com/unclecode/crawl4ai/issues)
-  * [Pull requests331 (331)](https://github.com/unclecode/crawl4ai/pulls)
+  * [Pull requests335 (335)](https://github.com/unclecode/crawl4ai/pulls)
   * [Discussions](https://github.com/unclecode/crawl4ai/discussions)
   * [Actions](https://github.com/unclecode/crawl4ai/actions)
   * [Projects](https://github.com/unclecode/crawl4ai/projects)
@@ -98,7 +98,7 @@ More items
 ![unclecode](https://avatars.githubusercontent.com/u/12494079?s=60&v=4)
 **[crawl4ai](https://github.com/unclecode/crawl4ai)**
 Public
-  * [Sponsor](https://github.com/sponsors/unclecode)
+  * Sponsor
   * [Notifications](https://github.com/login?return_to=%2Funclecode%2Fcrawl4ai)You must be signed in to change notification settings
   * [Fork9.3k (9.3k)](https://github.com/login?return_to=%2Funclecode%2Fcrawl4ai)
   * [Star88.6k (88.6k)](https://github.com/login?return_to=%2Funclecode%2Fcrawl4ai)You must be signed in to star a repository
@@ -122,7 +122,7 @@ Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for A
 ### Stars
 **88.6k** stars
 ### Watchers
-**425** watching
+**424** watching
 ### Forks
 [**9.3k** forks](https://github.com/unclecode/crawl4ai/forks)
 [Report repository](https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Funclecode%2Fcrawl4ai&report=unclecode+%28user%29)
@@ -1586,7 +1586,7 @@ Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for A
 ### Stars
 **88.6k** stars
 ### Watchers
-**425** watching
+**424** watching
 ### Forks
 [**9.3k** forks](https://github.com/unclecode/crawl4ai/forks)
 [Report repository](https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Funclecode%2Fcrawl4ai&report=unclecode+%28user%29)
