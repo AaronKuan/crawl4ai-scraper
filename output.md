@@ -85,7 +85,7 @@ You signed in with another tab or window. [Reload](https://github.com/unclecode/
 ## Repository navigation
   * [Code](https://github.com/unclecode/crawl4ai)
   * [Issues64 (64)](https://github.com/unclecode/crawl4ai/issues)
-  * [Pull requests338 (338)](https://github.com/unclecode/crawl4ai/pulls)
+  * [Pull requests342 (342)](https://github.com/unclecode/crawl4ai/pulls)
   * [Discussions](https://github.com/unclecode/crawl4ai/discussions)
   * [Actions](https://github.com/unclecode/crawl4ai/actions)
   * [Projects](https://github.com/unclecode/crawl4ai/projects)
@@ -98,10 +98,10 @@ More items
 ![unclecode](https://avatars.githubusercontent.com/u/12494079?s=60&v=4)
 **[crawl4ai](https://github.com/unclecode/crawl4ai)**
 Public
-  * [Sponsor](https://github.com/sponsors/unclecode)
+  * Sponsor
   * [Notifications](https://github.com/login?return_to=%2Funclecode%2Fcrawl4ai)You must be signed in to change notification settings
   * [Fork9.3k (9.3k)](https://github.com/login?return_to=%2Funclecode%2Fcrawl4ai)
-  * [Star88.7k (88.7k)](https://github.com/login?return_to=%2Funclecode%2Fcrawl4ai)You must be signed in to star a repository
+  * [Star88.8k (88.8k)](https://github.com/login?return_to=%2Funclecode%2Fcrawl4ai)You must be signed in to star a repository
 
 
 ## About
@@ -120,9 +120,9 @@ Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for A
 [Security policy](https://github.com/unclecode/crawl4ai#security-ov-file)
 [Activity](https://github.com/unclecode/crawl4ai/activity)
 ### Stars
-**88.7k** stars
+**88.8k** stars
 ### Watchers
-**426** watching
+**425** watching
 ### Forks
 [**9.3k** forks](https://github.com/unclecode/crawl4ai/forks)
 [Report repository](https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Funclecode%2Fcrawl4ai&report=unclecode+%28user%29)
@@ -133,8 +133,14 @@ Go to file
 Code
 Open more actions menu
 ## Latest commit
+[![unclecode](https://avatars.githubusercontent.com/u/12494079?v=4&size=40)](https://github.com/unclecode)[unclecode](https://github.com/unclecode/crawl4ai/commits?author=unclecode)
+[Merge pull request](https://github.com/unclecode/crawl4ai/commit/4e4bab5d44a7557eb403f137ec589833368a3e38) [#2614](https://github.com/unclecode/crawl4ai/pull/2614) [from unclecode/feat/docs-s2-8](https://github.com/unclecode/crawl4ai/commit/4e4bab5d44a7557eb403f137ec589833368a3e38)
+Open commit details
+Nov 23, 2026
+[4e4bab5](https://github.com/unclecode/crawl4ai/commit/4e4bab5d44a7557eb403f137ec589833368a3e38) · Nov 23, 2026
 ## History
 [1,922 Commits](https://github.com/unclecode/crawl4ai/commits/main/)
+Open commit details
 [](https://github.com/unclecode/crawl4ai/commits/main/)1,922 Commits
 ## Folders and files  
 | Name  | Name  | Last commit message  | Last commit date  |  
@@ -1578,9 +1584,9 @@ Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for A
 [Security policy](https://github.com/unclecode/crawl4ai#security-ov-file)
 [Activity](https://github.com/unclecode/crawl4ai/activity)
 ### Stars
-**88.7k** stars
+**88.8k** stars
 ### Watchers
-**426** watching
+**425** watching
 ### Forks
 [**9.3k** forks](https://github.com/unclecode/crawl4ai/forks)
 [Report repository](https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Funclecode%2Fcrawl4ai&report=unclecode+%28user%29)
