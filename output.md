@@ -84,8 +84,8 @@ You signed in with another tab or window. [Reload](https://github.com/unclecode/
 
 ## Repository navigation
   * [Code](https://github.com/unclecode/crawl4ai)
-  * [Issues69 (69)](https://github.com/unclecode/crawl4ai/issues)
-  * [Pull requests353 (353)](https://github.com/unclecode/crawl4ai/pulls)
+  * [Issues70 (70)](https://github.com/unclecode/crawl4ai/issues)
+  * [Pull requests355 (355)](https://github.com/unclecode/crawl4ai/pulls)
   * [Discussions](https://github.com/unclecode/crawl4ai/discussions)
   * [Actions](https://github.com/unclecode/crawl4ai/actions)
   * [Projects](https://github.com/unclecode/crawl4ai/projects)
@@ -127,7 +127,7 @@ Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for A
 [**9.3k** forks](https://github.com/unclecode/crawl4ai/forks)
 [Report repository](https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Funclecode%2Fcrawl4ai&report=unclecode+%28user%29)
 main
-[Branches](https://github.com/unclecode/crawl4ai/branches)[Tags](https://github.com/unclecode/crawl4ai/tags)
+[**238** Branches](https://github.com/unclecode/crawl4ai/branches)[**67** Tags](https://github.com/unclecode/crawl4ai/tags)
 [](https://github.com/unclecode/crawl4ai/branches)[](https://github.com/unclecode/crawl4ai/tags)
 Go to file
 Code
