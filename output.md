@@ -84,8 +84,8 @@ You signed in with another tab or window. [Reload](https://github.com/unclecode/
 
 ## Repository navigation
   * [Code](https://github.com/unclecode/crawl4ai)
-  * [Issues66 (66)](https://github.com/unclecode/crawl4ai/issues)
-  * [Pull requests419 (419)](https://github.com/unclecode/crawl4ai/pulls)
+  * [Issues67 (67)](https://github.com/unclecode/crawl4ai/issues)
+  * [Pull requests439 (439)](https://github.com/unclecode/crawl4ai/pulls)
   * [Discussions](https://github.com/unclecode/crawl4ai/discussions)
   * [Actions](https://github.com/unclecode/crawl4ai/actions)
   * [Projects](https://github.com/unclecode/crawl4ai/projects)
@@ -101,7 +101,7 @@ Public
   * [Sponsor](https://github.com/sponsors/unclecode)
   * [Notifications](https://github.com/login?return_to=%2Funclecode%2Fcrawl4ai)You must be signed in to change notification settings
   * [Fork9.4k (9.4k)](https://github.com/login?return_to=%2Funclecode%2Fcrawl4ai)
-  * [Star89.5k (89.5k)](https://github.com/login?return_to=%2Funclecode%2Fcrawl4ai)You must be signed in to star a repository
+  * [Star89.6k (89.6k)](https://github.com/login?return_to=%2Funclecode%2Fcrawl4ai)You must be signed in to star a repository
 
 
 ## About
@@ -120,7 +120,7 @@ Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for A
 [Security policy](https://github.com/unclecode/crawl4ai#security-ov-file)
 [Activity](https://github.com/unclecode/crawl4ai/activity)
 ### Stars
-**89.5k** stars
+**89.6k** stars
 ### Watchers
 **423** watching
 ### Forks
@@ -690,45 +690,18 @@ Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for A
 [Security policy](https://github.com/unclecode/crawl4ai#security-ov-file)
 [Activity](https://github.com/unclecode/crawl4ai/activity)
 ### Stars
-**89.5k** stars
+**89.6k** stars
 ### Watchers
 **423** watching
 ### Forks
 [**9.4k** forks](https://github.com/unclecode/crawl4ai/forks)
 [Report repository](https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Funclecode%2Fcrawl4ai&report=unclecode+%28user%29)
-## [Releases](https://github.com/unclecode/crawl4ai/releases)25 (25)
-[ Release v0.9.7Latest Dec 24, 2026 ](https://github.com/unclecode/crawl4ai/releases/tag/v0.9.7)
-[+ 24 releases](https://github.com/unclecode/crawl4ai/releases)
+## Releases
 ## Sponsor this project
-  * [![@unclecode](https://avatars.githubusercontent.com/u/12494079?s=64&v=4)](https://github.com/unclecode)[**unclecode**](https://github.com/unclecode) UncleCode[](https://github.com/sponsors/unclecode)Sponsor @unclecode
-
-
-[Learn more about GitHub Sponsors](https://github.com/sponsors)
-## [Used by](https://github.com/unclecode/crawl4ai/network/dependents)3.5K (3.5K)
-[ ![@shumanhi](https://avatars.githubusercontent.com/u/5374050?s=64&v=4)![@fmtr](https://avatars.githubusercontent.com/u/91422607?s=64&v=4)![@boanlab](https://avatars.githubusercontent.com/u/124050145?s=64&v=4)![@4evour](https://avatars.githubusercontent.com/u/167200760?s=64&v=4)![@suiyisuixing](https://avatars.githubusercontent.com/u/245487910?s=64&v=4) + 3,473](https://github.com/unclecode/crawl4ai/network/dependents)
-## [Contributors](https://github.com/unclecode/crawl4ai/graphs/contributors)122 (122)
-  * [![@unclecode](https://avatars.githubusercontent.com/u/12494079?s=64&v=4)](https://github.com/unclecode)
-  * [![@ntohidi](https://avatars.githubusercontent.com/u/17140097?s=64&v=4)](https://github.com/ntohidi)
-  * [![@aravindkarnam](https://avatars.githubusercontent.com/u/15815124?s=64&v=4)](https://github.com/aravindkarnam)
-  * [![@claude](https://avatars.githubusercontent.com/u/81847?s=64&v=4)](https://github.com/claude)
-  * [![@SohamKukreti](https://avatars.githubusercontent.com/u/114597712?s=64&v=4)](https://github.com/SohamKukreti)
-  * [![@hafezparast](https://avatars.githubusercontent.com/u/14273305?s=64&v=4)](https://github.com/hafezparast)
-  * [![@murphycw](https://avatars.githubusercontent.com/u/158214348?s=64&v=4)](https://github.com/murphycw)
-  * [![@talelboussetta](https://avatars.githubusercontent.com/u/187740793?s=64&v=4)](https://github.com/talelboussetta)
-  * [![@YuriNachos](https://avatars.githubusercontent.com/u/19365375?s=64&v=4)](https://github.com/YuriNachos)
-  * [![@prokopis3](https://avatars.githubusercontent.com/u/20098206?s=64&v=4)](https://github.com/prokopis3)
-  * [![@bizrockman](https://avatars.githubusercontent.com/u/17730156?s=64&v=4)](https://github.com/bizrockman)
-  * [![@Nalhin](https://avatars.githubusercontent.com/u/45081785?s=64&v=4)](https://github.com/Nalhin)
-  * [![@adityajai119](https://avatars.githubusercontent.com/u/139571373?s=64&v=4)](https://github.com/adityajai119)
-  * [![@rbushri](https://avatars.githubusercontent.com/u/9002117?s=64&v=4)](https://github.com/rbushri)
-
-
-[+ 108 contributors](https://github.com/unclecode/crawl4ai/graphs/contributors)
+## Packages
+## Used by
+## Contributors
 ## Languages
-  * [Python98.9%](https://github.com/unclecode/crawl4ai/search?l=python)
-  * [Other1.1%](https://github.com/unclecode/crawl4ai/search?l=Other)
-
-
 ## Footer
 [ ](https://github.com) © 2026 GitHub, Inc. 
 ### Footer navigation
