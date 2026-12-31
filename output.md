@@ -85,7 +85,7 @@ You signed in with another tab or window. [Reload](https://github.com/unclecode/
 ## Repository navigation
   * [Code](https://github.com/unclecode/crawl4ai)
   * [Issues67 (67)](https://github.com/unclecode/crawl4ai/issues)
-  * [Pull requests439 (439)](https://github.com/unclecode/crawl4ai/pulls)
+  * [Pull requests453 (453)](https://github.com/unclecode/crawl4ai/pulls)
   * [Discussions](https://github.com/unclecode/crawl4ai/discussions)
   * [Actions](https://github.com/unclecode/crawl4ai/actions)
   * [Projects](https://github.com/unclecode/crawl4ai/projects)
@@ -100,7 +100,7 @@ More items
 Public
   * [Sponsor](https://github.com/sponsors/unclecode)
   * [Notifications](https://github.com/login?return_to=%2Funclecode%2Fcrawl4ai)You must be signed in to change notification settings
-  * [Fork9.4k (9.4k)](https://github.com/login?return_to=%2Funclecode%2Fcrawl4ai)
+  * [Fork9.5k (9.5k)](https://github.com/login?return_to=%2Funclecode%2Fcrawl4ai)
   * [Star89.6k (89.6k)](https://github.com/login?return_to=%2Funclecode%2Fcrawl4ai)You must be signed in to star a repository
 
 
@@ -122,9 +122,9 @@ Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for A
 ### Stars
 **89.6k** stars
 ### Watchers
-**423** watching
+**422** watching
 ### Forks
-[**9.4k** forks](https://github.com/unclecode/crawl4ai/forks)
+[**9.5k** forks](https://github.com/unclecode/crawl4ai/forks)
 [Report repository](https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Funclecode%2Fcrawl4ai&report=unclecode+%28user%29)
 main
 [**247** Branches](https://github.com/unclecode/crawl4ai/branches)[**69** Tags](https://github.com/unclecode/crawl4ai/tags)
@@ -692,9 +692,9 @@ Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for A
 ### Stars
 **89.6k** stars
 ### Watchers
-**423** watching
+**422** watching
 ### Forks
-[**9.4k** forks](https://github.com/unclecode/crawl4ai/forks)
+[**9.5k** forks](https://github.com/unclecode/crawl4ai/forks)
 [Report repository](https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Funclecode%2Fcrawl4ai&report=unclecode+%28user%29)
 ## Releases
 ## Sponsor this project
